@@ -39,6 +39,8 @@ THE GATE — block = horizon, BH across all candidates, halves, decades
 
 Four candidates. All four clear a naive screen. One clears the gate.
 
+**Second experiment:** [optimising pure noise](docs/optimization_is_a_lottery.md). Across 300 simulated markets with no edge, the best of 549 moving-average settings shows an in-sample Sharpe above 1 in 61% of them. Runnable, numpy only.
+
 ---
 
 ## Why it exists
